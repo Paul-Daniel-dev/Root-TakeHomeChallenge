@@ -1,0 +1,5 @@
+{
+  "name": "dinopark",
+  "private": true,
+  "workspaces": ["BE", "FE"]
+}
