@@ -1,5 +1,12 @@
 {
   "name": "dinopark",
   "private": true,
-  "workspaces": ["BE", "FE"]
+  "workspaces": ["BE", "FE"],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "start": "npm start -w BE",
+    "test": "npm test -w BE",
+    "dev:be": "npm run dev -w BE",
+    "dev:fe": "npm run dev -w FE"
+  }
 }
