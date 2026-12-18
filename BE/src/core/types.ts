@@ -66,7 +66,10 @@ export type FlagCode =
   | "ID_FIELD_MISMATCH"
   | "UNDOCUMENTED_ID_FIELD"
   | "MISSING_DETAIL"
-  | "PARSER_ERROR";
+  | "PARSER_ERROR"
+  | "UNKNOWN_DINO"
+  | "DUPLICATE_ADD"
+  | "EVENT_AFTER_REMOVAL";
 
 export interface Flag {
   /** Which raw event this is about (its position in the feed). */
